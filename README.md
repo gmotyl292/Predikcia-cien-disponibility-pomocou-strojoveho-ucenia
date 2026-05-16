@@ -1,5 +1,5 @@
-├── data/                  # Ignorované v .gitignore (ochrana citlivých dát)
-├── output/                # Vygenerované tabuľky a grafy (výstupy skriptu generate_results.py)
+├── data/                  # stiahnutelne cez enstoe e a open meteo 
+├── output/                # Vygenerované tabuľky a grafy 
 ├── models/                # Implementácia modelov
 │   ├── lqr.py             # Kvantilová regresia s LASSO
 │   ├── qrf.py             # Random Forest
@@ -12,5 +12,3 @@
 ├── walk_forward.py        # Expanding window validácia
 ├── run_pipeline.py        # Hlavný orchester pre trénovanie a evaluáciu
 ├── generate_results.py    # Generovanie LaTeX kódu a grafov
-├── requirements.txt       # Zoznam závislostí
-└── README.md              # Hlavná dokumentácia
